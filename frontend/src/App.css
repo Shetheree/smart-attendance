@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(120deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+/* Center card */
+.container {
+  width: 380px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  margin: 100px auto;
+  text-align: center;
+}
+
+/* Headings */
+h1, h2 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+input, select {
+  width: 260px;
+  padding: 8px 10px;
+  margin: 8px auto;
+  display: block;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+  font-size: 14px;
+}
+input:focus, select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102,126,234,0.2);
+}
+
+
+button {
+  width: 260px;
+  padding: 10px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Semester buttons grid */
+.sem-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.sem-grid button {
+  width: 100%;
+}
+
+/* Summary cards */
+.card {
+  background: #f8f9ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 10px 0;
+  text-align: left;
+}
